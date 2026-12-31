@@ -92,7 +92,7 @@ If you want to check whether the hydropmeter is compatible with your type of wat
 ## License
 MIT License
 
-Copyright (c) 2025 - 2026 simatec
+Copyright (c) 2025-2027 simatec
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
